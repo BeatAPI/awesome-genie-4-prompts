@@ -424,3 +424,5 @@ Have an original Genie 4 example with a complete prompt and recording? Please in
 ## Attribution and rights
 
 This independent collection is not affiliated with Google. Google and other creators retain their respective rights. The project links to official media; attribution alone does not grant permission to copy or rehost it. Cover artwork is an original illustration and is not a Genie 4 model output.
+
+The repository software is available under the [MIT License](./LICENSE); this does not grant rights to third-party prompts or media.
