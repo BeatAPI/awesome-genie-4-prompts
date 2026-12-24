@@ -11,7 +11,7 @@ GALLERY_EN = f'https://beatapi.io/gallery?{UTM}'
 GALLERY_ZH = f'https://beatapi.io/zh/gallery?{UTM}'
 PRICING_EN = f'https://beatapi.io/pricing?{UTM}'
 PRICING_ZH = f'https://beatapi.io/zh/pricing?{UTM}'
-DOCS_URL = 'https://docs.beatapi.io/quick-guide'
+DOCS_URL = 'https://beatapi.io/docs/quick-guide'
 
 ZH_TITLES = {
     'google-01': '雪地冠鹤',

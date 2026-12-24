@@ -8,7 +8,7 @@
 
 **19 official Google DeepMind Genie 4 world examples** with original prompts, preview frames, and direct video recordings — curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts).
 
-**[Explore BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide)** · **[Google DeepMind](https://deepmind.google/models/genie/)** · **[简体中文](./README.zh-CN.md)** · **[Contribute](./CONTRIBUTING.md)**
+**[Explore BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide)** · **[Google DeepMind](https://deepmind.google/models/genie/)** · **[简体中文](./README.zh-CN.md)** · **[Contribute](./CONTRIBUTING.md)**
 
 ## Visual Prompt Gallery (19 Worlds)
 

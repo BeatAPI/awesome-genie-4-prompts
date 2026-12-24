@@ -8,7 +8,7 @@
 
 收录 **19 条 Google DeepMind 官方 Genie 4 交互世界示例**，附完整原始提示词、预览封面与官方演示视频直链，由 [BeatAPI](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) 独立整理维护。
 
-**[浏览 BeatAPI 提示词画廊](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[API 文档](https://docs.beatapi.io/quick-guide)** · **[Google DeepMind 官方页](https://deepmind.google/models/genie/)** · **[English](./README.md)** · **[贡献案例](./CONTRIBUTING.md)**
+**[浏览 BeatAPI 提示词画廊](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide)** · **[Google DeepMind 官方页](https://deepmind.google/models/genie/)** · **[English](./README.md)** · **[贡献案例](./CONTRIBUTING.md)**
 
 ## 视觉提示词画廊（19 个世界）
 
