@@ -9,12 +9,12 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED_HOSTS = {
     'beatapi.io',
-    'docs.beatapi.io',
     'deepmind.google',
     'storage.googleapis.com',
     'lh3.googleusercontent.com',
 }
 ALLOWED_BEATAPI_PATHS = {
+    '/docs/quick-guide',
     '/gallery',
     '/zh/gallery',
     '/pricing',
