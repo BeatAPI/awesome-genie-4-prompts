@@ -2,7 +2,7 @@
 
 > 第一人称高山滑雪
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/p_-0p4hKfvKnnDSZ/genie4__demo__first-person-skiing__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/p_-0p4hKfvKnnDSZ/genie4__demo__first-person-skiing__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/p_-0p4hKfvKnnDSZ/genie4__demo__first-person-skiing__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/TSIxUk7JW7zOW1MD9Obry5HoShFN7xHCAqbF4_AAwidShLfRay42XyKbUAfv5tTBtNwh2S8hUjW0cl4maeFcNYLhqCMhfjRKwOwIfV7N1y5Cl25PXTA=w1440-rw-lo" alt="Preview of First Person Skiing" width="720" /></a>
 
@@ -25,4 +25,4 @@ Super realistic documentary-style first-person POV of a skier speeding downhill 
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

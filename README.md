@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts">
+  <a href="https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts">
     <img src="./assets/readme-hero.png" alt="Genie 4: Awesome World Prompts — an explorer overlooking an imagined world" width="100%" />
   </a>
 </p>
 
 # Awesome Genie 4 Prompts
 
-**19 official Google DeepMind Genie 4 world examples** with original prompts, preview frames, and direct video recordings — curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts).
+**19 official Google DeepMind Genie 4 world examples** with original prompts, preview frames, and direct video recordings — curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts).
 
-**[Explore BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide)** · **[Google DeepMind](https://deepmind.google/models/genie/)** · **[简体中文](./README.zh-CN.md)** · **[Contribute](./CONTRIBUTING.md)**
+**[Explore BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide)** · **[Google DeepMind](https://deepmind.google/models/genie/)** · **[简体中文](./README.zh-CN.md)** · **[Contribute](./CONTRIBUTING.md)**
 
 ## Visual Prompt Gallery (19 Worlds)
 
@@ -151,6 +151,6 @@ Have an original Genie 4 example with a complete prompt and recording? Please in
 
 ## Attribution and Rights
 
-This independent collection is maintained by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) and is not affiliated with Google. Google and respective creators retain all rights to their prompts and recordings. This repository links directly to official media; attribution alone does not grant permission to copy or rehost it. Cover artwork is an original illustration and not a Genie 4 output.
+This independent collection is maintained by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) and is not affiliated with Google. Google and respective creators retain all rights to their prompts and recordings. This repository links directly to official media; attribution alone does not grant permission to copy or rehost it. Cover artwork is an original illustration and not a Genie 4 output.
 
 Repository code is available under the [MIT License](./LICENSE).

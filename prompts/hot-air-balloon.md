@@ -2,7 +2,7 @@
 
 > 南极热气球视角
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/VvUx_Yw78KQgXQZD/genie4__demo__hot-air-balloon__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/VvUx_Yw78KQgXQZD/genie4__demo__hot-air-balloon__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/VvUx_Yw78KQgXQZD/genie4__demo__hot-air-balloon__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/hwZdlHtPPT2YvrpfPDaHztl3S5jEcn4fMEk4BWI3PueNMPuU6ZskVMguELNSWCiz6D1_YdLo2yg_MNNLo_d2LV_y-rQZfh2S68hI029FuuFLIC2V=w1440-rw-lo" alt="Preview of Hot Air Balloon" width="720" /></a>
 
@@ -27,4 +27,4 @@ Character: Shot from a first-person POV standing inside the woven wicker basket 
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

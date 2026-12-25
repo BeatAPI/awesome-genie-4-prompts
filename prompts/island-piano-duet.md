@@ -2,7 +2,7 @@
 
 > 湖中浮台萨克斯独奏
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/oX8UlJqT5rf4-RKV/genie4__demo__island-piano-duet__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/oX8UlJqT5rf4-RKV/genie4__demo__island-piano-duet__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/oX8UlJqT5rf4-RKV/genie4__demo__island-piano-duet__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/N00GpR2Kri0fQWLZzEPkt3gms6qJWOjhHvvm9iTKCyYh1rQAHGCQp0acWLH_rAiGbJD_VVt47aI09f4_J5FwZspJ2G-g5py54y7j0fNkQjmqlek-=w1440-rw-lo" alt="Preview of Island Piano Duet" width="720" /></a>
 
@@ -37,4 +37,4 @@ One continuous shot. Natural lake ambience, distant wind, soft water movement, a
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

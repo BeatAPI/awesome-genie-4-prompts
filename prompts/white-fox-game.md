@@ -2,7 +2,7 @@
 
 > 白狐互动世界演示
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/zyUru2TTSNK3ujSK/genie4__demo__white-fox-game__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/zyUru2TTSNK3ujSK/genie4__demo__white-fox-game__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/zyUru2TTSNK3ujSK/genie4__demo__white-fox-game__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/h47AxRQ1Wy3AVNLsfIBxjMjVbyJPoofPOlbfHo_QsndauKQFUq5AVL4xoD58fjfSXBSWjOh7wpKnrBK1tEfEUxKdhOn1UGRd0rfJ76tRWi1RpQs9ZZo=w1440-rw-lo" alt="Preview of White Fox Game" width="720" /></a>
 
@@ -31,4 +31,4 @@ One continuous shot.
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

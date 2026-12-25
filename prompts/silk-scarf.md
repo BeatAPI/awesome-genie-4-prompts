@@ -2,7 +2,7 @@
 
 > 山坡丝巾之河
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/GYg1cA63amW7yxni/genie4__demo__silk-scarf__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/GYg1cA63amW7yxni/genie4__demo__silk-scarf__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/GYg1cA63amW7yxni/genie4__demo__silk-scarf__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/8A2k_kCvICzDBO683hJazR63L7SXW2com2E2AQIZp7tKE-xACRdYRlwuT_gPV0pixttp-QhAU0FFBKD27Nw9QFJCgapYVxb_pUNz4OOEDojFh2fCXQ=w1440-rw-lo" alt="Preview of Silk Scarf" width="720" /></a>
 
@@ -27,4 +27,4 @@ Character: Winding in sweeping S-curves through the center of the grassy meadow 
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

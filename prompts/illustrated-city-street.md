@@ -2,7 +2,7 @@
 
 > 手绘插画城市街道
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/rx9MurIJro937Hd3/genie4__demo__illustrated-city-street__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/rx9MurIJro937Hd3/genie4__demo__illustrated-city-street__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/rx9MurIJro937Hd3/genie4__demo__illustrated-city-street__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/xUh_iXYxl51Si3eNF24O6f_fBB1pskNKpUGPU9H1GJtryD86UTDAlfgg5-wJfuUcbFCmnpMpETU1ipQsxXo4ZlV6MxG4BQoQNINrXS2lzl3R5QBd3Q=w1440-rw-lo" alt="Preview of Illustrated City Street" width="720" /></a>
 
@@ -33,4 +33,4 @@ Do not show any readable text anywhere in the scene. No text on buildings, no st
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

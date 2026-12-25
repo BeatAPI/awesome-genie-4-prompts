@@ -2,7 +2,7 @@
 
 > 第一人称魔术师沙龙
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/ua2J6Gv_QVVgQ3S6/genie4__demo__1p_magician__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/ua2J6Gv_QVVgQ3S6/genie4__demo__1p_magician__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/ua2J6Gv_QVVgQ3S6/genie4__demo__1p_magician__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/-qdFUReE7o2us0aZ6Q5tcIJ8FhOxoNoT0jLzuEJqE4Q18ynyeau00JOIt46jucU9ngBsH6ZZU7crGVPhG29R4DVjuKCmQQPjI11gWquIk9BEtQdt=w1440-rw-lo" alt="Preview of 1P Magician" width="720" /></a>
 
@@ -45,4 +45,4 @@ No theater, no stage, no fantasy, no cartoon, no plastic-looking people, no CGI 
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

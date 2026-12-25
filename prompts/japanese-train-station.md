@@ -2,7 +2,7 @@
 
 > 1980年代日本乡村车站
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/xKOFBX09afgT5VsX/genie4__demo__japanese-train-station__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/xKOFBX09afgT5VsX/genie4__demo__japanese-train-station__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/xKOFBX09afgT5VsX/genie4__demo__japanese-train-station__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/FPII9ZcbLcIZ8Tq_ZnRhJs5COpyA9iw0MW8FPJaOoruwAj4A8SoKrsV6tkX6r3XU4XZPQab-QdhtBb8T21sYOhtkOCMw-VV32oFC1tutP7fIKTjzHP0=w1440-rw-lo" alt="Preview of Japanese Train Station" width="720" /></a>
 
@@ -25,4 +25,4 @@ A crowded rural Japanese train station in the 1980s, packed with passengers wait
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

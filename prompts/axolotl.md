@@ -2,7 +2,7 @@
 
 > 溪流双只六角恐龙
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/7QA40mpW4RFurHAR/genie4__demo__axolotl__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/7QA40mpW4RFurHAR/genie4__demo__axolotl__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/7QA40mpW4RFurHAR/genie4__demo__axolotl__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/dL7gH0iazi56pfQGQj6JtiQa5jXWRsJL8K_5z1neCr9KZjLg1RoVJVpgL0IeqmOBLlklfOqjksto5NGLWehwb0u2rVmfRsJxFJ1WF9_c7H3rBNBF=w1440-rw-lo" alt="Preview of Axolotl" width="720" /></a>
 
@@ -33,4 +33,4 @@ Exactly two axolotls, no more. No aquarium, no fantasy environment, no glowing a
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

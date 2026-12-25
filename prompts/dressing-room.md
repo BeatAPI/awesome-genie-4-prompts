@@ -2,7 +2,7 @@
 
 > 音乐剧后台化妆间
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/tk19zzNlGRssEBhV/genie4__demo__dressing-room__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/tk19zzNlGRssEBhV/genie4__demo__dressing-room__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/tk19zzNlGRssEBhV/genie4__demo__dressing-room__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/omL213T3Bn2-49vYd00Vp0kcctCEm0USe0uc4Nmxtz3JY9Ec8jOADtRhudrdjOR3u8yDbKQTCLn5VRQE5CvF-kJsw2hvBGQZfkNtaKd3dU7SkL04lw=w1440-rw-lo" alt="Preview of Dressing Room" width="720" /></a>
 
@@ -25,4 +25,4 @@ Keep the exact frame and look of this Live-action footage following an extravaga
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

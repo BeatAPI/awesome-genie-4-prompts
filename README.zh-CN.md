@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts">
+  <a href="https://beatapi.io/zh/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts">
     <img src="./assets/readme-hero.png" alt="Genie 4 交互世界提示词画廊 — BeatAPI" width="100%" />
   </a>
 </p>
 
 # Awesome Genie 4 Prompts
 
-收录 **19 条 Google DeepMind 官方 Genie 4 交互世界示例**，附完整原始提示词、预览封面与官方演示视频直链，由 [BeatAPI](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) 独立整理维护。
+收录 **19 条 Google DeepMind 官方 Genie 4 交互世界示例**，附完整原始提示词、预览封面与官方演示视频直链，由 [BeatAPI](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) 独立整理维护。
 
-**[浏览 BeatAPI 提示词画廊](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide)** · **[Google DeepMind 官方页](https://deepmind.google/models/genie/)** · **[English](./README.md)** · **[贡献案例](./CONTRIBUTING.md)**
+**[浏览 BeatAPI 提示词画廊](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide)** · **[Google DeepMind 官方页](https://deepmind.google/models/genie/)** · **[English](./README.md)** · **[贡献案例](./CONTRIBUTING.md)**
 
 ## 视觉提示词画廊（19 个世界）
 
@@ -149,4 +149,4 @@
 
 欢迎提交附完整原始提示词、视频来源与权限说明的 Genie 4 案例，详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
-本项目由 [BeatAPI](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) 独立整理，与 Google 无官方关联。原始视频、提示词及其他素材的权利归各自权利人所有，本仓库仅保留官方媒体外链而不擅自转存；封面插画为原创设计，非 Genie 4 生成。仓库脚本遵循 [MIT License](./LICENSE)。
+本项目由 [BeatAPI](https://beatapi.io/zh/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) 独立整理，与 Google 无官方关联。原始视频、提示词及其他素材的权利归各自权利人所有，本仓库仅保留官方媒体外链而不擅自转存；封面插画为原创设计，非 Genie 4 生成。仓库脚本遵循 [MIT License](./LICENSE)。
