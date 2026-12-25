@@ -2,7 +2,7 @@
 
 > 睡莲池木舟
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/fmV9bHY_NrBtAj8Q/genie4__demo__boat-lilypods__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/fmV9bHY_NrBtAj8Q/genie4__demo__boat-lilypods__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/fmV9bHY_NrBtAj8Q/genie4__demo__boat-lilypods__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/9kM-E3WWY8yP0uFMtTNTKo1GPZhRgqso2nSLxVXg0kpb-sLlYsPn979Da1H-QqCjBpiuHJ1_4XJQF_PYyrwYFlgOkNQHBUMBgMNtY82NkQQ49gY939Y=w1440-rw-lo" alt="Preview of Boat Lilypods" width="720" /></a>
 
@@ -27,4 +27,4 @@ Character: Aerial view floating diagonally in the center of the dark water openi
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

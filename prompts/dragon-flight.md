@@ -2,7 +2,7 @@
 
 > 第一人称飞龙竞速
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/HQpHsUCfn1dhT5aM/genie4__demo__dragon-flight__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/HQpHsUCfn1dhT5aM/genie4__demo__dragon-flight__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/HQpHsUCfn1dhT5aM/genie4__demo__dragon-flight__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/LkcKmSjXYmOCOzKEP6SPPOIhiTKbssDdAjnjtXqIlsHfNZuINkhnkQWp2Uk4hBOCRopUmeROYC6Q-ZGGzLPhtEAaR4quAswCZA7Ba5Dthwr4sePuLQ=w1440-rw-lo" alt="Preview of Dragon Flight" width="720" /></a>
 
@@ -35,4 +35,4 @@ Audio: deep thunderous wingbeats, roaring high-altitude wind gusts, distant volc
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)

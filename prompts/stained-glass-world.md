@@ -2,7 +2,7 @@
 
 > 彩色玻璃世界
 
-**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/LJvzqExp7ZNjfnnQ/genie4__demo__stained-glass-world__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts)**
+**[Back to Gallery](../README.md)** · **[Play Video (WebM)](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/LJvzqExp7ZNjfnnQ/genie4__demo__stained-glass-world__UI-no-disclaimer__16x9__261027.webm)** · **[Google DeepMind Source](https://deepmind.google/models/genie/)** · **[BeatAPI Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts)**
 
 <a href="https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/LJvzqExp7ZNjfnnQ/genie4__demo__stained-glass-world__UI-no-disclaimer__16x9__261027.webm"><img src="https://lh3.googleusercontent.com/_CpTjemryNG_s3NmhURop3zkY9abPRUXJ5ZzuN9fvIH-9Q2a9Kr7R2OKV9WGWBwyv7eeIJ00lJPvyxSTIz2g33_FkIfr_zdJGqP2qjWs8OQPy9TcwuE=w1440-rw-lo" alt="Preview of Stained Glass World" width="720" /></a>
 
@@ -33,4 +33,4 @@ No text, no modern objects, no realism outside of the stained-glass universe.
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
+Curated by [BeatAPI](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-genie-4-prompts) · [API Docs](https://beatapi.io/docs/quick-guide)
